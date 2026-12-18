@@ -78,9 +78,11 @@ for the whole video is smaller. See [processing times](models.md#how-long-it-tak
 
 For VR and high fps
 
-'''bash
+```bash
 export XDG_CONFIG_HOME=/root/jasna-config
 ./jasna --input /root/input.mp4 --output /root/video-restored.mp4 --restoration-model-name ltx --ltx-fast --detection-model rfdetr-vr-v1 --retarget-high-fps off
+```
+
 To send a video up and get the result back, use your provider's file
 manager, or run this on your PC:
 
